@@ -1,0 +1,20 @@
+Big Query :
+
+Column wise storage.
+
+Creating table --> Schema.
+Partitioning and clustering : used for less Mb data, 
+large data partitioning by ingestion time.
+
+*depending on requirement.
+
+clustering order --> only 4 column;
+
+Click create table.
+
+-----------
+
+query wise table creation :
+
+
+data form is framework
